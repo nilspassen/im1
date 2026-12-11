@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" class="no-transition">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RUHIGE. – Day dances & night events in and around Zurich</title>
+  <meta name="description" content="RUHIGE. is an independent event label from Zurich – house music, underground club culture and moments people remember.">
+
+  <!-- Theme vor dem ersten Paint setzen (verhindert Aufblitzen) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("ruhige-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link t-label" href="#main">Skip to content</a>
+
+  <!-- ========== Header ========== -->
+  <header class="header" id="top">
+    <div class="header__logo">
+      <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
+    </div>
+
+    <nav class="header__nav" aria-label="Main">
+          <a class="header__link t-label" href="index.html" aria-current="page">Home</a>
+          <a class="header__link t-label" href="about.html">About</a>
+          <a class="header__link t-label" href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header__right">
+      <span class="t-label t-label--regular t-muted">Zurich · Est. 2025</span>
+      <div class="theme-toggle" role="group" aria-label="Appearance">
+            <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
+            <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
+          </div>
+    </div>
+
+    <button class="header__menu-btn t-label" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu">
+      Menu
+      <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </header>
+
+  <!--Mobile-Menü-->
+  <div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" inert>
+    <div class="menu__top">
+      <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
+      <button class="menu__close" type="button" data-menu-close>
+        <span class="t-label">Close</span>
+        <span class="menu__close-icon" aria-hidden="true">✕</span>
+      </button>
+    </div>
+
+    <nav aria-label="Mobile">
+      <a class="menu__link" href="index.html" aria-current="page">
+        <span class="menu__link-text">Home</span>
+        <span class="t-label t-label--regular t-muted">01</span>
+      </a>
+      <a class="menu__link" href="about.html">
+        <span class="menu__link-text">About</span>
+        <span class="t-label t-label--regular t-muted">02</span>
+      </a>
+      <a class="menu__link" href="contact.html">
+        <span class="menu__link-text">Contact</span>
+        <span class="t-label t-label--regular t-muted">03</span>
+      </a>
+    </nav>
+
+    <div class="menu__bottom">
+      <div class="menu__mode">
+        <span class="t-label t-muted">Appearance</span>
+        <div class="theme-toggle" role="group" aria-label="Appearance (menu)">
+            <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
+            <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
+          </div>
+      </div>
+      <div class="menu__social">
+        <a class="t-label" href="https://www.instagram.com/ruhige.dept/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a class="t-label" href="https://www.tiktok.com/@ruhige.dept" target="_blank" rel="noopener">TikTok ↗</a>
+      </div>
+      <a class="t-body" href="mailto:ruhige.dept@gmail.com">ruhige.dept@gmail.com</a>
+      <span class="t-label t-label--regular t-muted">Zurich · Est. 2025</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-label="Intro">
+      <img class="hero__img" src="assets/img/hero.jpg" alt="Crowd dancing at a RUHIGE. night" width="1585" height="1982" fetchpriority="high">
+      <h1 class="hero__logo"><img src="assets/logo/logo-hero.png" alt="RUHIGE." width="2000" height="268"></h1>
+      <a class="btn btn--secondary hero__btn" href="about.html">About us <span class="btn__arrow" aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- About-Teaser -->
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">About</h2>
+      </div>
+      <div class="section__body">
+        <div class="teaser">
+          <p class="t-h1">Founded in November 2025 by three friends from the Zurich Oberland – now a team of four creating moments people remember.</p>
+          <a class="btn btn--link" href="about.html">Read more <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- From the archive -->
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">From the archive</h2>
+        <span class="t-label t-muted t-label--regular">Posters 2026</span>
+      </div>
+      <div class="section__body">
+        <ul class="posters">
+          <li class="poster">
+            <img class="poster__img" src="assets/img/poster-supermarket.jpg" alt="RUHIGE. poster for Supermarket, 27.11.26" width="960" height="1200" loading="lazy">
+            <div class="poster__meta">
+              <h3 class="poster__title">Supermarket</h3>
+              <time class="t-label t-label--regular t-muted" datetime="2026-11-27">27.11.26</time>
+            </div>
+          </li>
+          <li class="poster">
+            <img class="poster__img" src="assets/img/poster-palais-mascotte.jpg" alt="RUHIGE. poster for Palais Mascotte, 30.10.26" width="960" height="1200" loading="lazy">
+            <div class="poster__meta">
+              <h3 class="poster__title">Palais Mascotte</h3>
+              <time class="t-label t-label--regular t-muted" datetime="2026-10-30">30.10.26</time>
+            </div>
+          </li>
+          <li class="poster">
+            <img class="poster__img" src="assets/img/poster-moods.jpg" alt="RUHIGE. poster for Moods Schiffbau, 19.09.26" width="960" height="1200" loading="lazy">
+            <div class="poster__meta">
+              <h3 class="poster__title">Moods Schiffbau</h3>
+              <time class="t-label t-label--regular t-muted" datetime="2026-09-19">19.09.26</time>
+            </div>
+          </li>
+          <li class="poster">
+            <img class="poster__img" src="assets/img/poster-tram-museum.jpg" alt="RUHIGE. poster for Tram Museum, 15.08.26" width="960" height="1200" loading="lazy">
+            <div class="poster__meta">
+              <h3 class="poster__title">Tram Museum</h3>
+              <time class="t-label t-label--regular t-muted" datetime="2026-08-15">15.08.26</time>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact-CTA -->
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Contact</h2>
+      </div>
+      <div class="section__body">
+        <div class="cta">
+          <p class="t-display-l">Work with us.</p>
+          <p class="t-body-l t-muted">Booking · venues · partnerships · press</p>
+          <a class="btn btn--primary" href="contact.html">Get in touch <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--Footer-->
+  <footer class="footer">
+    <div class="footer__cols">
+      <div class="footer__col footer__brand">
+        <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
+        <p class="t-body t-muted">Day dances &amp; night events<br>in and around Zurich.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer">
+        <span class="footer__col-title t-label t-muted">Navigate</span>
+        <a class="footer__link t-label" href="index.html">Home</a>
+        <a class="footer__link t-label" href="about.html">About</a>
+        <a class="footer__link t-label" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="footer__col footer__col--follow">
+        <span class="footer__col-title t-label t-muted">Follow</span>
+        <a class="footer__link t-label" href="https://www.instagram.com/ruhige.dept/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a class="footer__link t-label" href="https://www.tiktok.com/@ruhige.dept" target="_blank" rel="noopener">TikTok ↗</a>
+        <a class="footer__link t-label" href="mailto:ruhige.dept@gmail.com">ruhige.dept@gmail.com</a>
+      </div>
+
+      <div class="footer__col footer__col--legal">
+        <span class="footer__col-title t-label t-muted">Legal</span>
+        <a class="footer__link t-label" href="imprint.html">Imprint</a>
+        <a class="footer__link t-label" href="#">Privacy</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span class="t-label t-label--regular t-muted">© 2026 RUHIGE. GmbH · Uster, Switzerland</span>
+      <a class="footer__link t-label" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
