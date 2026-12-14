@@ -1,52 +1,41 @@
 <!DOCTYPE html>
-<html lang="en" class="no-transition">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact – RUHIGE.</title>
   <meta name="description" content="Booking, venues, partnerships or press – get in touch with RUHIGE.">
 
-  <!-- Theme vor dem ersten Paint setzen (verhindert Aufblitzen) -->
-  <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem("ruhige-theme"); } catch (e) {}
-      if (t !== "light" && t !== "dark") {
-        t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      }
-      document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
+  <!-- script.js setzt sofort Light/Dark (darum im head, ohne defer) -->
+  <script src="script.js"></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
 
   <link rel="stylesheet" href="style.css">
-
-  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link t-label" href="#main">Skip to content</a>
 
-  <!-- ========== Header ========== -->
-  <header class="header" id="top">
+  <!-- Header -->
+  <header class="header">
     <div class="header__logo">
       <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
     </div>
 
     <nav class="header__nav" aria-label="Main">
-          <a class="header__link t-label" href="index.html">Home</a>
-          <a class="header__link t-label" href="about.html">About</a>
-          <a class="header__link t-label" href="contact.html" aria-current="page">Contact</a>
+      <a class="header__link t-label" href="index.html">Home</a>
+      <a class="header__link t-label" href="about.html">About</a>
+      <a class="header__link t-label" href="contact.html" aria-current="page">Contact</a>
     </nav>
 
     <div class="header__right">
       <span class="t-label t-label--regular t-muted">Zurich · Est. 2025</span>
       <div class="theme-toggle" role="group" aria-label="Appearance">
-            <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
-            <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
-          </div>
+        <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
+        <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
+      </div>
     </div>
 
     <button class="header__menu-btn t-label" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu">
@@ -55,8 +44,8 @@
     </button>
   </header>
 
-  <!-- ========== Mobile-Menü ========== -->
-  <div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" inert>
+  <!-- Mobile-Menü -->
+  <div class="menu" id="mobile-menu">
     <div class="menu__top">
       <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
       <button class="menu__close" type="button" data-menu-close>
@@ -84,9 +73,9 @@
       <div class="menu__mode">
         <span class="t-label t-muted">Appearance</span>
         <div class="theme-toggle" role="group" aria-label="Appearance (menu)">
-            <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
-            <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
-          </div>
+          <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
+          <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
+        </div>
       </div>
       <div class="menu__social">
         <a class="t-label" href="https://www.instagram.com/ruhige.dept/" target="_blank" rel="noopener">Instagram ↗</a>
@@ -103,65 +92,63 @@
         <h2 class="t-label">Contact</h2>
         <span class="t-label t-muted t-label--regular">Say hello</span>
       </div>
-      <div class="section__body">
-        <div class="page-hero">
-          <h1 class="t-display-xl">Write us.</h1>
-          <p class="page-hero__lead t-body-l t-muted">Booking, venues, partnerships or press – tell us what you have in mind. We read every message.</p>
-        </div>
+      <div class="page-hero">
+        <h1 class="t-display-xl">Write us.</h1>
+        <p class="page-hero__lead t-body-l t-muted">Booking, venues, partnerships or press – tell us what you have in mind. We read every message.</p>
       </div>
     </section>
 
     <section class="contact-main" aria-label="Contact details and form">
       <div class="contact-info">
-          <div class="info-row">
-            <h2 class="t-label t-muted">Email</h2>
-            <a class="info-row__value" href="mailto:ruhige.dept@gmail.com"><span>ruhige.dept@gmail.com</span><span class="info-row__arrow" aria-hidden="true">↗</span></a>
-            <p class="t-body-s t-muted">Fastest way to reach us</p>
-          </div>
-          <div class="info-row">
-            <h2 class="t-label t-muted">Instagram</h2>
-            <a class="info-row__value" href="https://www.instagram.com/ruhige.dept/" target="_blank" rel="noopener"><span>@ruhige.dept</span><span class="info-row__arrow" aria-hidden="true">↗</span></a>
-            <p class="t-body-s t-muted">News, lineups, tickets</p>
-          </div>
-          <div class="info-row">
-            <h2 class="t-label t-muted">TikTok</h2>
-            <a class="info-row__value" href="https://www.tiktok.com/@ruhige.dept" target="_blank" rel="noopener"><span>@ruhige.dept</span><span class="info-row__arrow" aria-hidden="true">↗</span></a>
-            <p class="t-body-s t-muted">Moments from our nights</p>
-          </div>
-          <div class="info-row">
-            <h2 class="t-label t-muted">Based in</h2>
-            <p class="info-row__value">Uster &amp; Zurich</p>
-            <p class="t-body-s t-muted">Switzerland</p>
-          </div>
+        <div class="info-row">
+          <h2 class="t-label t-muted">Email</h2>
+          <a class="info-row__value" href="mailto:ruhige.dept@gmail.com"><span>ruhige.dept@gmail.com</span><span class="info-row__arrow" aria-hidden="true">↗</span></a>
+          <p class="t-body-s t-muted">Fastest way to reach us</p>
+        </div>
+        <div class="info-row">
+          <h2 class="t-label t-muted">Instagram</h2>
+          <a class="info-row__value" href="https://www.instagram.com/ruhige.dept/" target="_blank" rel="noopener"><span>@ruhige.dept</span><span class="info-row__arrow" aria-hidden="true">↗</span></a>
+          <p class="t-body-s t-muted">News, lineups, tickets</p>
+        </div>
+        <div class="info-row">
+          <h2 class="t-label t-muted">TikTok</h2>
+          <a class="info-row__value" href="https://www.tiktok.com/@ruhige.dept" target="_blank" rel="noopener"><span>@ruhige.dept</span><span class="info-row__arrow" aria-hidden="true">↗</span></a>
+          <p class="t-body-s t-muted">Moments from our nights</p>
+        </div>
+        <div class="info-row">
+          <h2 class="t-label t-muted">Based in</h2>
+          <p class="info-row__value">Uster &amp; Zurich</p>
+          <p class="t-body-s t-muted">Switzerland</p>
+        </div>
       </div>
 
       <form class="contact-form" id="contact-form" novalidate>
         <div class="contact-form__row">
-            <div class="field">
-              <label class="t-label" for="name">Name</label>
-              <input class="field__input" id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required aria-describedby="name-error">
-              <p class="field__error t-body-s" id="name-error" hidden></p>
-            </div>
-            <div class="field">
-              <label class="t-label" for="email">Email</label>
-              <input class="field__input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="email-error">
-              <p class="field__error t-body-s" id="email-error" hidden></p>
-            </div>
+          <div class="field">
+            <label class="t-label" for="name">Name</label>
+            <input class="field__input" id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required aria-describedby="name-error">
+            <p class="field__error t-body-s" id="name-error" hidden></p>
+          </div>
+          <div class="field">
+            <label class="t-label" for="email">Email</label>
+            <input class="field__input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="email-error">
+            <p class="field__error t-body-s" id="email-error" hidden></p>
+          </div>
         </div>
-            <div class="field">
-              <label class="t-label" for="company">Company / Venue (optional)</label>
-              <input class="field__input" id="company" name="company" type="text" placeholder="Where are you from?" autocomplete="organization">
-            </div>
-            <div class="field">
-              <label class="t-label" for="message">Message</label>
-              <textarea class="field__input field__input--area" id="message" name="message" placeholder="Tell us about your idea – date, venue, artists …" rows="5" required aria-describedby="message-error"></textarea>
-              <p class="field__error t-body-s" id="message-error" hidden></p>
-            </div>
+        <div class="field">
+          <label class="t-label" for="company">Company / Venue (optional)</label>
+          <input class="field__input" id="company" name="company" type="text" placeholder="Where are you from?" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label class="t-label" for="message">Message</label>
+          <textarea class="field__input field__input--area" id="message" name="message" placeholder="Tell us about your idea – date, venue, artists …" rows="5" required aria-describedby="message-error"></textarea>
+          <p class="field__error t-body-s" id="message-error" hidden></p>
+        </div>
 
         <div>
           <label class="checkbox">
             <input class="checkbox__input" type="checkbox" name="consent" id="consent" required aria-describedby="consent-error">
-            <span class="t-body-s t-muted">I agree that my data is used to answer my request (see <a href="#">Privacy</a>).</span>
+            <span class="t-body-s t-muted">I agree that my data is used to answer my request (see <a href="privacy.html">Privacy</a>).</span>
           </label>
           <p class="field__error t-body-s" id="consent-error" hidden></p>
         </div>
@@ -176,7 +163,7 @@
     </section>
   </main>
 
-  <!-- ========== Footer ========== -->
+  <!-- Footer -->
   <footer class="footer">
     <div class="footer__cols">
       <div class="footer__col footer__brand">
@@ -201,8 +188,7 @@
       <div class="footer__col footer__col--legal">
         <span class="footer__col-title t-label t-muted">Legal</span>
         <a class="footer__link t-label" href="imprint.html">Imprint</a>
-        <!-- TODO: Datenschutzseite fehlt noch im Figma -->
-        <a class="footer__link t-label" href="#">Privacy</a>
+        <a class="footer__link t-label" href="privacy.html">Privacy</a>
       </div>
     </div>
 

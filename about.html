@@ -1,52 +1,41 @@
 <!DOCTYPE html>
-<html lang="en" class="no-transition">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About – RUHIGE.</title>
   <meta name="description" content="Founded in November 2025 by friends with a shared passion for electronic music. The story behind RUHIGE.">
 
-  <!-- Theme vor dem ersten Paint setzen (verhindert Aufblitzen) -->
-  <script>
-    (function () {
-      var t = null;
-      try { t = localStorage.getItem("ruhige-theme"); } catch (e) {}
-      if (t !== "light" && t !== "dark") {
-        t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      }
-      document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
+  <!-- script.js setzt sofort Light/Dark (darum im head, ohne defer) -->
+  <script src="script.js"></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
 
   <link rel="stylesheet" href="style.css">
-
-  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link t-label" href="#main">Skip to content</a>
 
-  <!-- ========== Header ========== -->
-  <header class="header" id="top">
+  <!-- Header -->
+  <header class="header">
     <div class="header__logo">
       <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
     </div>
 
     <nav class="header__nav" aria-label="Main">
-          <a class="header__link t-label" href="index.html">Home</a>
-          <a class="header__link t-label" href="about.html" aria-current="page">About</a>
-          <a class="header__link t-label" href="contact.html">Contact</a>
+      <a class="header__link t-label" href="index.html">Home</a>
+      <a class="header__link t-label" href="about.html" aria-current="page">About</a>
+      <a class="header__link t-label" href="contact.html">Contact</a>
     </nav>
 
     <div class="header__right">
       <span class="t-label t-label--regular t-muted">Zurich · Est. 2025</span>
       <div class="theme-toggle" role="group" aria-label="Appearance">
-            <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
-            <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
-          </div>
+        <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
+        <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
+      </div>
     </div>
 
     <button class="header__menu-btn t-label" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu">
@@ -55,8 +44,8 @@
     </button>
   </header>
 
-  <!-- ========== Mobile-Menü ========== -->
-  <div class="menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" inert>
+  <!-- Mobile-Menü -->
+  <div class="menu" id="mobile-menu">
     <div class="menu__top">
       <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
       <button class="menu__close" type="button" data-menu-close>
@@ -84,9 +73,9 @@
       <div class="menu__mode">
         <span class="t-label t-muted">Appearance</span>
         <div class="theme-toggle" role="group" aria-label="Appearance (menu)">
-            <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
-            <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
-          </div>
+          <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
+          <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
+        </div>
       </div>
       <div class="menu__social">
         <a class="t-label" href="https://www.instagram.com/ruhige.dept/" target="_blank" rel="noopener">Instagram ↗</a>
@@ -97,12 +86,11 @@
     </div>
   </div>
 
+  <!-- Main -->
   <main id="main">
     <section class="section section--full">
-      <div class="section__body">
-        <div class="page-hero page-hero--about">
-          <h1 class="t-display-l">We create moments<br>people remember.</h1>
-        </div>
+      <div class="page-hero page-hero--about">
+        <h1 class="t-display-l">We create moments<br>people remember.</h1>
       </div>
     </section>
 
@@ -112,13 +100,11 @@
       <div class="section__label">
         <h2 class="t-label">Our story</h2>
       </div>
-      <div class="section__body">
-        <div class="story t-body-l">
-          <p>Founded in November 2025 by four friends with a shared passion for electronic music, RUHIGE. is an independent event label based in Zurich, Switzerland.</p>
-          <p>Driven by a love for house music, underground club culture and authentic connections, our vision is to create experiences that go beyond the music itself. We bring together international artists, local DJs and a growing community of like-minded people in carefully selected venues, combining music with a strong visual identity and attention to detail.</p>
-          <p>Throughout 2026, RUHIGE. has made its mark across Zurich, hosting events at venues such as Amboss Rampe, Soluna, Tram-Museum and Palais Mascotte. The highlight of the year came on November 27th, when RUHIGE. made its debut at the legendary Supermarket Club with Locklead as headliner. Welcoming 660 guests, the night marked our biggest event to date and a significant milestone in our journey. Taking over the very club that inspired us from the beginning made this moment even more special.</p>
-          <p>What started as an idea between four friends has grown into a community united by music. And we’re only getting started.</p>
-        </div>
+      <div class="story t-body-l">
+        <p>Founded in November 2025 by four friends with a shared passion for electronic music, RUHIGE. is an independent event label based in Zurich, Switzerland.</p>
+        <p>Driven by a love for house music, underground club culture and authentic connections, our vision is to create experiences that go beyond the music itself. We bring together international artists, local DJs and a growing community of like-minded people in carefully selected venues, combining music with a strong visual identity and attention to detail.</p>
+        <p>Throughout 2026, RUHIGE. has made its mark across Zurich, hosting events at venues such as Amboss Rampe, Soluna, Tram-Museum and Palais Mascotte. The highlight of the year came on November 27th, when RUHIGE. made its debut at the legendary Supermarket Club with Locklead as headliner. Welcoming 660 guests, the night marked our biggest event to date and a significant milestone in our journey. Taking over the very club that inspired us from the beginning made this moment even more special.</p>
+        <p>What started as an idea between four friends has grown into a community united by music. And we’re only getting started.</p>
       </div>
     </section>
 
@@ -127,35 +113,33 @@
         <h2 class="t-label">Behind RUHIGE.</h2>
         <span class="t-label t-muted t-label--regular">Nils Passen</span>
       </div>
-      <div class="section__body">
-        <div class="bio">
-          <img class="bio__img" src="assets/img/nils.jpg" alt="Portrait of Nils Passen" width="792" height="990" loading="lazy">
-          <div class="bio__text">
-            <p class="t-label t-muted">Nils Passen · DJ as PASSEN</p>
-            <h2 class="t-h1">Hi, I’m Nils.</h2>
-            <p class="bio__intro">I’m one of the co-founders of RUHIGE. Besides planning our nights, I’m responsible for our visual identity, creative direction and communication. Behind the decks, I play as PASSEN, blending house, minimal and groovy, bass-driven sounds. For me, RUHIGE. is more than an event label – it’s a way to express my creativity, share my passion for music and build a community around it.</p>
-            <dl class="facts">
-              <div class="fact">
-                <dt class="fact__label t-label t-muted">From</dt>
-                <dd class="t-body">Uster</dd>
-              </div>
-              <div class="fact">
-                <dt class="fact__label t-label t-muted">Plays as</dt>
-                <dd class="t-body">PASSEN</dd>
-              </div>
-              <div class="fact">
-                <dt class="fact__label t-label t-muted">Played at</dt>
-                <dd class="t-body">Supermarket, Palais Mascotte, Moods Schiffbau, Tram Museum, Soluna, Amboss Rampe, Zeughaus, Mäx</dd>
-              </div>
-            </dl>
-            <a class="btn btn--secondary" href="https://www.instagram.com/passen.music/" target="_blank" rel="noopener">Instagram <span class="btn__arrow" aria-hidden="true">→</span></a>
-          </div>
+      <div class="bio">
+        <img class="bio__img" src="assets/img/nils.jpg" alt="Portrait of Nils Passen" width="792" height="990" loading="lazy">
+        <div class="bio__text">
+          <p class="t-label t-muted">Nils Passen · DJ as PASSEN</p>
+          <h2 class="t-h1">Hi, I’m Nils.</h2>
+          <p class="bio__intro">I’m one of the co-founders of RUHIGE. Besides planning our nights, I’m responsible for our visual identity, creative direction and communication. Behind the decks, I play as PASSEN, blending house, minimal and groovy, bass-driven sounds. For me, RUHIGE. is more than an event label – it’s a way to express my creativity, share my passion for music and build a community around it.</p>
+          <dl class="facts">
+            <div class="fact">
+              <dt class="fact__label t-label t-muted">From</dt>
+              <dd class="t-body">Uster</dd>
+            </div>
+            <div class="fact">
+              <dt class="fact__label t-label t-muted">Plays as</dt>
+              <dd class="t-body">PASSEN</dd>
+            </div>
+            <div class="fact">
+              <dt class="fact__label t-label t-muted">Played at</dt>
+              <dd class="t-body">Supermarket, Palais Mascotte, Moods Schiffbau, Tram Museum, Soluna, Amboss Rampe, Zeughaus, Mäx</dd>
+            </div>
+          </dl>
+          <a class="btn btn--secondary" href="https://www.instagram.com/passen.music/" target="_blank" rel="noopener">Instagram <span class="btn__arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ========== Footer ========== -->
+  <!-- Footer -->
   <footer class="footer">
     <div class="footer__cols">
       <div class="footer__col footer__brand">
@@ -180,8 +164,7 @@
       <div class="footer__col footer__col--legal">
         <span class="footer__col-title t-label t-muted">Legal</span>
         <a class="footer__link t-label" href="imprint.html">Imprint</a>
-        <!-- TODO: Datenschutzseite fehlt noch im Figma -->
-        <a class="footer__link t-label" href="#">Privacy</a>
+        <a class="footer__link t-label" href="privacy.html">Privacy</a>
       </div>
     </div>
 

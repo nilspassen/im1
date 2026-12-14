@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy – RUHIGE.</title>
+  <meta name="description" content="How RUHIGE. GmbH handles your personal data on this website.">
+
+  <!-- script.js setzt sofort Light/Dark (darum im head, ohne defer) -->
+  <script src="script.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link t-label" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__logo">
+      <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
+    </div>
+
+    <nav class="header__nav" aria-label="Main">
+      <a class="header__link t-label" href="index.html">Home</a>
+      <a class="header__link t-label" href="about.html">About</a>
+      <a class="header__link t-label" href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header__right">
+      <span class="t-label t-label--regular t-muted">Zurich · Est. 2025</span>
+      <div class="theme-toggle" role="group" aria-label="Appearance">
+        <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
+        <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
+      </div>
+    </div>
+
+    <button class="header__menu-btn t-label" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-menu">
+      Menu
+      <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </header>
+
+  <!-- Mobile-Menü -->
+  <div class="menu" id="mobile-menu">
+    <div class="menu__top">
+      <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
+      <button class="menu__close" type="button" data-menu-close>
+        <span class="t-label">Close</span>
+        <span class="menu__close-icon" aria-hidden="true">✕</span>
+      </button>
+    </div>
+
+    <nav aria-label="Mobile">
+      <a class="menu__link" href="index.html">
+        <span class="menu__link-text">Home</span>
+        <span class="t-label t-label--regular t-muted">01</span>
+      </a>
+      <a class="menu__link" href="about.html">
+        <span class="menu__link-text">About</span>
+        <span class="t-label t-label--regular t-muted">02</span>
+      </a>
+      <a class="menu__link" href="contact.html">
+        <span class="menu__link-text">Contact</span>
+        <span class="t-label t-label--regular t-muted">03</span>
+      </a>
+    </nav>
+
+    <div class="menu__bottom">
+      <div class="menu__mode">
+        <span class="t-label t-muted">Appearance</span>
+        <div class="theme-toggle" role="group" aria-label="Appearance (menu)">
+          <button class="theme-toggle__seg" type="button" data-theme-value="light" aria-pressed="true"><span aria-hidden="true">☀</span> Light</button>
+          <button class="theme-toggle__seg" type="button" data-theme-value="dark" aria-pressed="false"><span aria-hidden="true">☾</span> Dark</button>
+        </div>
+      </div>
+      <div class="menu__social">
+        <a class="t-label" href="https://www.instagram.com/ruhige.dept/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a class="t-label" href="https://www.tiktok.com/@ruhige.dept" target="_blank" rel="noopener">TikTok ↗</a>
+      </div>
+      <a class="t-body" href="mailto:ruhige.dept@gmail.com">ruhige.dept@gmail.com</a>
+      <span class="t-label t-label--regular t-muted">Zurich · Est. 2025</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Privacy</h2>
+        <span class="t-label t-muted t-label--regular">Last updated 12.2026</span>
+      </div>
+      <div class="page-hero page-hero--imprint">
+        <h1 class="t-display-xl">Privacy.</h1>
+        <p class="page-hero__lead t-body-l t-muted">How we handle your personal data on this website – according to the Swiss Data Protection Act (nDSG).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Responsible</h2>
+      </div>
+      <div class="legal-content">
+        <p class="t-h3">RUHIGE. GmbH<br>Loren-Allee 18<br>8610 Uster<br>Switzerland<br><a href="mailto:ruhige.dept@gmail.com">ruhige.dept@gmail.com</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Hosting</h2>
+      </div>
+      <div class="legal-content">
+        <p class="t-body t-muted">This website is hosted by Hostpoint AG in Switzerland. When you visit the website, the server automatically stores technical data in log files: your IP address, date and time, the page you visited and your browser. This data is needed to run the website securely and is not combined with other data.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Contact</h2>
+      </div>
+      <div class="legal-content">
+        <p class="t-body t-muted">If you write to us by email or use the contact form, your email app sends the message to us. We only use your name, email address, company and message to answer your request. The contact form itself does not store any data on this website. We do not pass your data on to third parties.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Fonts</h2>
+      </div>
+      <div class="legal-content">
+        <p class="t-body t-muted">This website uses the font Inter from Google Fonts (Google LLC, USA). To display it, your browser connects to Google’s servers, which means your IP address is transmitted to Google.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Local storage</h2>
+      </div>
+      <div class="legal-content">
+        <p class="t-body t-muted">If you choose Light or Dark mode, this choice is saved in your browser (local storage) so it stays the same on every page. It is not sent to us. This website uses no cookies, no tracking and no analytics.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Social media</h2>
+      </div>
+      <div class="legal-content">
+        <p class="t-body t-muted">We link to our profiles on Instagram and TikTok. These are normal links: no data is sent to these platforms until you click on them. After that, the privacy policy of the respective platform applies.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Your rights</h2>
+      </div>
+      <div class="legal-content">
+        <p class="t-body t-muted">You can ask us at any time which personal data we have about you, and you can ask us to correct or delete it. Just write to <a href="mailto:ruhige.dept@gmail.com">ruhige.dept@gmail.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__label">
+        <h2 class="t-label">Changes</h2>
+      </div>
+      <div class="legal-content">
+        <p class="t-body t-muted">We may update this privacy policy if our website changes. The current version is always published on this page.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__cols">
+      <div class="footer__col footer__brand">
+        <a class="logo" href="index.html" aria-label="RUHIGE. – Home"><img src="assets/logo/logo.png" alt="RUHIGE." width="169" height="24"></a>
+        <p class="t-body t-muted">Day dances &amp; night events<br>in and around Zurich.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer">
+        <span class="footer__col-title t-label t-muted">Navigate</span>
+        <a class="footer__link t-label" href="index.html">Home</a>
+        <a class="footer__link t-label" href="about.html">About</a>
+        <a class="footer__link t-label" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="footer__col footer__col--follow">
+        <span class="footer__col-title t-label t-muted">Follow</span>
+        <a class="footer__link t-label" href="https://www.instagram.com/ruhige.dept/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a class="footer__link t-label" href="https://www.tiktok.com/@ruhige.dept" target="_blank" rel="noopener">TikTok ↗</a>
+        <a class="footer__link t-label" href="mailto:ruhige.dept@gmail.com">ruhige.dept@gmail.com</a>
+      </div>
+
+      <div class="footer__col footer__col--legal">
+        <span class="footer__col-title t-label t-muted">Legal</span>
+        <a class="footer__link t-label" href="imprint.html">Imprint</a>
+        <a class="footer__link t-label" href="privacy.html">Privacy</a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span class="t-label t-label--regular t-muted">© 2026 RUHIGE. GmbH · Uster, Switzerland</span>
+      <a class="footer__link t-label" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
